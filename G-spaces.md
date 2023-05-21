@@ -1,0 +1,1 @@
+Let G be a convergence group and let G-Conv denote the category of convergence G-spaces.
