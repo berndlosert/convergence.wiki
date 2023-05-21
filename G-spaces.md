@@ -1,1 +1,1 @@
-Let G be a convergence group and let G-Conv denote the category of convergence G-spaces.
+Let G be a convergence group and let G-Conv denote the category of convergence G-spaces. Let f<sub>i</sub> be a family of morphisms in G-Conv.
