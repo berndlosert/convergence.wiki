@@ -1,4 +1,4 @@
-### Important categories
+# Important categories
 
 - Let `Set` be the category of sets and functions.
 - Let `SmGrp`, `Mon`, `Grp` be, respectively, the category of semigroups, monoids, groups and homomorphisms. 
@@ -7,7 +7,7 @@
 - For `S` an object of `SmGrp` (resp. `Mon`, `Grp`), let `S-Set` be the category of `S`-sets and equivariant functions, i.e. sets `X` equipped with a left `S`-action.
 - For `S` an object of `ConvSmGrp` (resp. `ConvMon`, `ConvGrp`), let `S-Conv` be the category of `S`-spaces and continuous equivariant functions.
 
-### Categorical properties of `S-Set`
+# Categorical properties of `S-Set`
 
 - `S-Set` is isomorphic to the Eilenberg-Moore category of `T`-algebras where `T` is the monad `TX = S * X`.
 - The forgetful functor `U : S-Set -> Set` creates limits and colimits.
