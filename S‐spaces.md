@@ -11,6 +11,8 @@
 
 - `S-Set` is isomorphic to the Eilenberg-Moore category of `T`-algebras where `T` is the monad `TX = S * X`.
 - The forgetful functor `U : S-Set -> Set` creates limits and colimits.
+- Limits in `S-Set` are computed pointwise. For example, the product of two `S`-spaces `X` and `Y` is just `X * Y` where the action is defined so that `s(x, y) = (sx, sy)`.
+
 
 
 
